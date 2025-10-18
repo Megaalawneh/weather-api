@@ -1,70 +1,97 @@
-# Getting Started with Create React App
+🌤️ Weather App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A modern React + Material UI weather application that displays real-time weather information for selected cities using the OpenWeatherMap API.
+Supports both Arabic and English languages and automatically adjusts time formatting using Moment.js localization.
 
-## Available Scripts
+🚀 Features
 
-In the project directory, you can run:
+🌍 Multi-language support (Arabic 🇸🇦 / English 🇬🇧)
 
-### `npm start`
+⏰ Live time display using moment.js
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+🌡️ Real-time weather data (temperature, highs, lows, description, and icon)
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+🧭 City selector for Irbid, Amman, and Zarqa
 
-### `npm test`
+💅 Modern UI built with Material UI (MUI)
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+🔄 Dynamic theme & typography
 
-### `npm run build`
+📱 Fully responsive design
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+🧠 Technologies Used
+Category	Technology
+Frontend	React.js (Hooks, useState, useEffect)
+UI Framework	Material UI (MUI)
+Styling	CSS + MUI styling
+HTTP Client	Axios
+Localization	react-i18next
+Date & Time	Moment.js
+API	OpenWeatherMap
+⚙️ Setup Instructions
+1. Clone the Repository
+git clone https://github.com/your-username/weather-app.git
+cd weather-app
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+2. Install Dependencies
+npm install
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+3. Add Your OpenWeatherMap API Key
 
-### `npm run eject`
+Replace the API key in the URL inside your code:
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+appid=YOUR_API_KEY_HERE
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+You can get your free API key from OpenWeatherMap
+.
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+4. Run the App
+npm start
 
-## Learn More
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+The app will start at http://localhost:3000
+.
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+🌆 Cities Supported
 
-### Code Splitting
+Irbid
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+Amman
 
-### Analyzing the Bundle Size
+Zarqa
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+(You can easily add more cities by updating the coordinates in the code.)
 
-### Making a Progressive Web App
+🌐 Localization
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+Arabic and English support via react-i18next
 
-### Advanced Configuration
+Time and date automatically formatted based on the selected language using moment.locale()
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+📁 Folder Structure
+src/
+ ├── App.js
+ ├── App.css
+ ├── i18n.js           # Translation configuration
+ ├── assets/           # Icons or extra media
+ └── components/       # (Optional future components)
 
-### Deployment
+🧩 Example Screenshot
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+(Add one once your app UI is ready — use something like ![App Screenshot](screenshot.png))
 
-### `npm run build` fails to minify
+💡 Future Improvements
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Add 5-day forecast view
+
+Auto-detect location using Geolocation API
+
+Add dark/light mode toggle
+
+Show humidity, wind speed, and pressure
+
+🧑‍💻 Author
+
+Motasm Alawneh
+Frontend Developer | React Enthusiast
